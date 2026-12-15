@@ -4,12 +4,15 @@
 
 ```console
 $ whoami
-salil — platform engineer @ KrispCall (Aug 2023 – present)
+salil — support & implementation / devops @ Clusus Digital Solutions (Feb 2026 – present)
 
 $ cat now.txt
-• Running Kubernetes clusters with 500+ pods, GitOps with ArgoCD
-• Supporting 50+ engineers with CI/CD, deployments and infrastructure
+• Deploying Java banking software for 8 banks in Oman on k3s, Nomad and Tomcat
+• 2 bank go-lives and 5+ production releases, with rollback plans and Bash-automated deployments
 • Building an AWS platform from scratch with Terraform, in public
+
+$ cat previously.txt
+• KrispCall (2023–2026): Kubernetes with 500+ pods, GitOps with ArgoCD, CI/CD for 50+ engineers
 ```
 
 ### 🏗️ Currently building: [AWS Platform Lab](https://github.com/salil-kayastha/aws-platform-lab)
@@ -26,12 +29,12 @@ A production-style AWS platform built with Terraform, one phase at a time. Every
 
 | Area | Tools |
 |---|---|
-| **Containers & orchestration** | Kubernetes · Docker · ArgoCD (GitOps) · Docker Compose |
+| **Containers & orchestration** | Kubernetes · k3s · Helm · HashiCorp Nomad · Docker · ArgoCD (GitOps) |
 | **CI/CD** | GitLab CI · GitHub Actions · Fastlane |
 | **Cloud & IaC** | AWS (EC2, VPC) · DigitalOcean · Proxmox · Terraform (learning in public) |
 | **Observability** | Prometheus · Grafana · Loki · Datadog · SigNoz · Zabbix |
 | **Security** | Cloudflare WAF · HashiCorp Vault · OpenVPN · Trivy · SonarQube · TLS/PKI |
-| **Data & web** | PostgreSQL · Redis · MongoDB · NGINX |
+| **Data & web** | PostgreSQL · Redis · MongoDB · NGINX · Apache Tomcat |
 | **Scripting** | Bash · Python · Ruby |
 
 ### ✍️ Latest posts
